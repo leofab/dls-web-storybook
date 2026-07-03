@@ -1,0 +1,28 @@
+import PlatformDemo from '@site/src/components/PlatformDemo';
+
+# Button
+
+<PlatformDemo iosSrc="/videos/ios-button.webp" androidSrc="/videos/android-button.webp" />
+
+## Usage
+
+- Primary button for main actions
+- Secondary for alternative actions
+- Destructive for irreversible actions
+
+## States
+
+- Default
+- Pressed
+- Disabled
+- Loading
+
+## Props
+
+| Prop | Type | Default |
+|------|------|---------|
+| variant | `'primary' \| 'secondary' \| 'destructive'` | `'primary'` |
+| size | `'sm' \| 'md' \| 'lg'` | `'md'` |
+| disabled | `boolean` | `false` |
+| loading | `boolean` | `false` |
+| onPress | `() => void` | — |
